@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+nav {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 0;
+}
+
+.foto img {
+    height: auto;
+    display: block;
+    width: 300px;
+}
+
+.price {
+    color: #495323;     
+    font-size: 28px;     
+    font-weight: bold;
+    margin: 15px 0 25px; 
+}
+
+
+button {
+    background-color: #1e90ff;
+    color: #fff;
+    padding: 15px 40px;      
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;      
+    cursor: pointer;
+    min-width: 220px;        
+    transition: 0.3s ease;   
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    background-color: #1c8fc3;
+}
+
+
+.deskripsi .container {
+    border: 1px solid black;
+    background: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    background-color: #F6F0D7;
+}
+
+.deskripsi{
+    margin-bottom: 50px;
+}
+
+.deskripsi li p{
+    margin-top:5px;
+    
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid #ddd;
+}
+
+body {
+    background-color: #C5D89D;
+}
